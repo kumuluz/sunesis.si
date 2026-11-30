@@ -13,6 +13,31 @@ const postsBySlug = new Map(insightPosts.map((post) => [post.slug, post]))
 export type InsightThumbnail = StaticImageData & { contain?: boolean }
 
 const customThumbnails: Record<string, InsightThumbnail> = {
+  'autonomous-agenticai-organisation': {
+    src: '/images/insights/autonomous-agenticai-organisation/digital-worker.svg',
+    width: 480,
+    height: 300,
+  },
+  'beyond-chatbots-multi-agent-architecture': {
+    src: '/images/insights/beyond-chatbots-multi-agent-architecture/agent-team.svg',
+    width: 480,
+    height: 300,
+  },
+  'insurance-digitalisation-with-kumuluzapi': {
+    src: '/images/insights/insurance-digitalisation-with-kumuluzapi/mobile-claim.svg',
+    width: 480,
+    height: 300,
+  },
+  'integrating-energy-devices-with-ems-using-kumuluzapi': {
+    src: '/images/insights/integrating-energy-devices-with-ems-using-kumuluzapi/energy-gateway.svg',
+    width: 480,
+    height: 300,
+  },
+  'crowdsensing-in-marketing': {
+    src: '/images/insights/crowdsensing-in-marketing/retail-heatmap.svg',
+    width: 480,
+    height: 300,
+  },
   'kumuluz-tech-sovereignty-catalogue': {
     src: '/images/insights/kumuluz-tech-sovereignty-catalogue/announcement.png',
     width: 472,
