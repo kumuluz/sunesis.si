@@ -10,7 +10,15 @@ export const INSIGHT_SLUGS = insightPosts.map((post) => post.slug)
 
 const postsBySlug = new Map(insightPosts.map((post) => [post.slug, post]))
 
-const customThumbnails: Record<string, StaticImageData> = {
+export type InsightThumbnail = StaticImageData & { contain?: boolean }
+
+const customThumbnails: Record<string, InsightThumbnail> = {
+  'kumuluz-tech-sovereignty-catalogue': {
+    src: '/images/insights/kumuluz-tech-sovereignty-catalogue/announcement.png',
+    width: 472,
+    height: 532,
+    contain: true,
+  },
   'si-geos-ai-sodelavec-za-uradne-podatke': {
     src: '/images/insights/si-geos-ai-sodelavec-za-uradne-podatke/si-geos-analiza-poplav.png',
     width: 673,
@@ -70,12 +78,16 @@ export function categorySlug(category: string): string {
     .replace(/^-|-$/g, '')
 }
 
-export function thumbnailForSlug(slug: string) {
+export function thumbnailForSlug(slug: string): InsightThumbnail {
   const customThumbnail = customThumbnails[slug]
   if (customThumbnail) return customThumbnail
 
   const post = postsBySlug.get(slug)
   if (!post) return thumbnails[0]
+  for (const translation of Object.values(post.translations ?? {})) {
+    const sharedThumbnail = customThumbnails[translation]
+    if (sharedThumbnail) return sharedThumbnail
+  }
   return thumbnails[post.thumbnail % thumbnails.length] ?? thumbnails[0]
 }
 

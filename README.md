@@ -141,7 +141,7 @@ Intro paragraph — this becomes the listing excerpt.
 - Everything above `<!--more-->` becomes the 200-character excerpt.
 - Images go in `public/assets/images/posts-<slug>/` and may keep the Jekyll `{{site.baseurl}}` prefix; the generator strips it.
 
-A card thumbnail is assigned automatically from [src/components/thumbnails/](src/components/thumbnails/) by hashing the slug, so a post keeps the same image for its lifetime and no image repeats within a page of results. Adding a post never changes an existing post's thumbnail.
+Card thumbnails default to a stable image from [src/components/thumbnails/](src/components/thumbnails/) based on the slug. A custom thumbnail configured for one post in [src/content/insights/index.ts](src/content/insights/index.ts) is also used for its linked translation unless the translation has its own override.
 
 `posts.generated.ts` and `bodies.generated.ts` are build output and are git-ignored — never commit them. The generated split is what keeps the article HTML out of the listing page's client bundle.
 
