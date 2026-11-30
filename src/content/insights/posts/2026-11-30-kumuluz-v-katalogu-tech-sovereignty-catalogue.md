@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 'Kumuluz je zdaj v katalogu Tech Sovereignty Catalogue'
+title: 'Kumuluz je uvrščen v Tech Sovereignty Catalogue'
 date: 2026-11-30
 author: ezupancic
 language: sl

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 'Kumuluz joins the Tech Sovereignty Catalogue'
+title: 'Kumuluz is listed in the Tech Sovereignty Catalogue'
 date: 2026-11-30
 author: ezupancic
 language: en
