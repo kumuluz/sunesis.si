@@ -94,7 +94,7 @@ Grouping per post keeps generic filenames (`diagram.png`, `screenshot.png`) from
 
 - Always write a real `alt` description; it is the only text a screen reader gets.
 - The enforced CSP is `img-src 'self'` — **images must be local files**. Hotlinked external images will not load.
-- Do not add a header or cover image. Each post's card thumbnail is assigned automatically from `src/components/thumbnails/` by hashing the slug, and stays fixed for the life of the post.
+- Do not add a header or cover image. Card thumbnails default to a stable image from `src/components/thumbnails/` based on the slug. To feature a specific graphic on the listing, add it to `customThumbnails` in `src/content/insights/index.ts` under one post slug. Linked translations share it automatically. Set `contain: true` when cropping would cut off text.
 
 Legacy posts reference `{{site.baseurl}}/assets/images/…`; the generator strips that prefix at build time. Leave those alone — the path above is for new posts.
 

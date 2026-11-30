@@ -1,10 +1,10 @@
-import type { StaticImageData } from 'next/image'
+import type { InsightThumbnail } from '../../content/insights'
 import type { InsightPost } from '../../views/insights/types'
 import { cardHover } from '../cards/card-hover'
 
 type ArticleCardProps = {
   post: InsightPost
-  thumbnail: StaticImageData
+  thumbnail: InsightThumbnail
   href: string
   categoryLabels: Record<string, string>
   dateLabel: string
@@ -27,7 +27,7 @@ export function ArticleCard({
         {/* next/image injects a style attribute that violates the enforced CSP. */}
         <img
           alt=""
-          className="block size-full object-cover"
+          className={`block size-full ${thumbnail.contain ? 'object-contain' : 'object-cover'}`}
           decoding="async"
           height={thumbnail.height}
           loading="lazy"
