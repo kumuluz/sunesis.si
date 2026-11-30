@@ -19,10 +19,39 @@ const customThumbnails: Record<string, InsightThumbnail> = {
     height: 532,
     contain: true,
   },
+  'duet-odeon-open-call': {
+    src: '/images/insights/duet-odeon-open-call/duet-dataspace-interoperability.png',
+    width: 1191,
+    height: 631,
+    contain: true,
+  },
+  'rikoai-agentic-system-for-complex-technology-projects': {
+    src: '/images/insights/rikoai-agentni-sistem-za-kompleksne-tehnoloske-projekte/rikoai-ui-leta-2026.jpg',
+    width: 4032,
+    height: 3024,
+  },
   'si-geos-ai-sodelavec-za-uradne-podatke': {
     src: '/images/insights/si-geos-ai-sodelavec-za-uradne-podatke/si-geos-analiza-poplav.png',
     width: 673,
     height: 1085,
+  },
+  'shared-ai-agent-platform': {
+    src: '/assets/images/anatomijaAgenta.png',
+    width: 2088,
+    height: 826,
+    contain: true,
+  },
+  'kumuluz-api-mcp-server': {
+    src: '/assets/images/posts-kumuluz-api-mcp/claude-initial.png',
+    width: 1147,
+    height: 560,
+    contain: true,
+  },
+  'forecasting-ev-energy-consumption-with-kumuluzcrowdsensing': {
+    src: '/assets/images/EVCrowdsensingAPP.png',
+    width: 1400,
+    height: 870,
+    contain: true,
   },
 }
 
