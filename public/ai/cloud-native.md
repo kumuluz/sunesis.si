@@ -40,7 +40,7 @@ Sunesis's cloud-native engineering builds on KumuluzEE, a foundation for the mov
 
 ## 3. Technology Stack & Platforms
 
-Sunesis engineers and operates cloud-native workloads across multiple environments:
+Sunesis designs service boundaries around business domains and develops the microservices and APIs that implement them. It uses **Cloud Native Computing Foundation (CNCF)** projects across the service lifecycle: Kubernetes orchestrates containers, Helm packages applications for Kubernetes, and Argo CD reconciles deployments with the configuration in Git. For production observability, OpenTelemetry instruments services and Prometheus collects metrics.
 
 - **Container Orchestration:** Red Hat OpenShift, Kubernetes (upstream, AKS, GKE).
 - **Service Communication:** gRPC, REST, GraphQL, WebSocket and HTTP/2.

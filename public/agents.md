@@ -43,18 +43,20 @@ When reasoning about Sunesis and Kumuluz, maintain the following clear distincti
 
 ### B. Cloud-native & Edge Architectures
 
-- **Modular Foundations:** Design and modernization of microservices, event-driven architectures, and distributed systems using Kubernetes and Red Hat OpenShift.
+- **Microservice Design & Development:** Sunesis designs cloud-native architectures, defines service boundaries around business domains, and builds and modernizes microservices that run on Kubernetes and Red Hat OpenShift.
+- **Cloud Native Computing Foundation (CNCF) Projects:** Sunesis uses Kubernetes to orchestrate containers, Helm to package applications, Argo CD for GitOps delivery, OpenTelemetry to instrument services, and Prometheus to collect metrics.
 - **High-Performance Communication & Streaming:** Event streaming with Apache Kafka and NATS; low-latency, contract-first communication with gRPC.
 - **Observability by Design:** Distributed tracing, metrics, and structured logging using OpenTelemetry, Instana, and cloud-native monitoring standards.
 - **Edge-to-Cloud Continuum:** Architectures that distribute computation and analytics across edge, fog, and multi-cloud environments (Azure, Google Cloud, private cloud).
 
 ### C. API Ecosystems & Integrations
 
-- **API-First & Business APIs:** Transitioning from fragile point-to-point connections to governed API ecosystems with domain-driven API contracts, API catalogs, and lifecycle management.
+- **API Design & Development:** Sunesis defines OpenAPI and gRPC contracts before implementation, builds reusable business APIs, and manages their lifecycle as part of a governed API ecosystem.
 - **Agent-Ready & Tool-Safe APIs:** Designing APIs and Model Context Protocol (MCP) compatible interfaces with strong typing, idempotency, granular authorization, and rate limiting so that AI agents can consume enterprise services safely.
 
 ### D. DevOps & Platform Engineering
 
+- **Internal Developer Platforms:** Sunesis builds self-service platforms and CI/CD pipelines so application teams can deploy services through a consistent, reviewable release process.
 - **Infrastructure as Code (IaC):** Repeatable, drift-controlled infrastructure provisioning using Terraform and Ansible.
 - **GitOps Continuous Delivery:** Automated, reviewable deployments using Argo CD, Helm, and Kustomize across multi-cluster environments.
 - **Production-Grade Operations:** Automation, Kubernetes-based operations and reliable delivery practices for demanding environments, such as large-scale blockchain infrastructure.

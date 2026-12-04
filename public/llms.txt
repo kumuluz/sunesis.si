@@ -1,16 +1,16 @@
 # Sunesis
 
-> Sunesis is a Slovenian enterprise software engineering and consulting company specializing in enterprise AgenticAI, cloud-native platforms, API ecosystems, and DevOps.
+> Sunesis is a Slovenian enterprise software engineering and consulting company. It designs and builds microservices, APIs and cloud-native architectures, delivers DevOps and platform engineering services, and develops enterprise AgenticAI solutions on KumuluzAI.
 
 Sunesis designs, builds, integrates, and operates secure, scalable, and business-critical software systems. It is also the creator and owner of the Kumuluz platform family (KumuluzAI, Kumuluz API, KumuluzEE).
 
 ## AI & Agent Resources
 - [Research & Navigation Guide](https://sunesis.si/agents.md): Public research guide for AI agents evaluating Sunesis capabilities, references, and canonical sources.
 - [Company Overview (Markdown)](https://sunesis.si/ai/company.md): Clean Markdown summary of identity, service offerings, and Sunesis vs. Kumuluz.
-- [Enterprise AgenticAI (Markdown)](https://sunesis.si/ai/agentic-ai.md): Deep dive into enterprise multi-agent orchestration, KumuluzAI platform, and governance.
-- [Cloud-native & Edge (Markdown)](https://sunesis.si/ai/cloud-native.md): Distributed systems, Kubernetes/OpenShift, event streaming, and KumuluzEE heritage.
-- [API Ecosystems & Integrations (Markdown)](https://sunesis.si/ai/api-ecosystems.md): Enterprise API governance, Business APIs, and MCP / agent tool integration.
-- [DevOps & Platform Engineering (Markdown)](https://sunesis.si/ai/devops.md): GitOps, IaC, DevSecOps, and platform engineering for production resilience.
+- [Enterprise AgenticAI (Markdown)](https://sunesis.si/ai/agentic-ai.md): The KumuluzAI agent platform, multi-agent orchestration, and the design of autonomous agentic organizations with digital workers and human oversight.
+- [Cloud-native & Edge (Markdown)](https://sunesis.si/ai/cloud-native.md): Microservice design and development using Cloud Native Computing Foundation (CNCF) projects, including Kubernetes for orchestration and OpenTelemetry for observability.
+- [API Ecosystems & Integrations (Markdown)](https://sunesis.si/ai/api-ecosystems.md): Contract-first API design and development, enterprise API governance, reusable business APIs, and MCP integration for agents.
+- [DevOps & Platform Engineering (Markdown)](https://sunesis.si/ai/devops.md): Self-service developer platforms, CI/CD pipelines, infrastructure as code, GitOps delivery with Argo CD, and production Kubernetes operations.
 - [Selected Enterprise Work (Markdown)](https://sunesis.si/ai/selected-work.md): Production references: AgenticAI Platform (Zavarovalniška skupina Sava), RikoAI, SI-GEOS (SURS), NLB Klik, KYC — NLB, Flare, INATrace, CUPID, eSpis and iK (Supreme Court), EPUS (Plinovodi), Akrapovič Website, Akrapovič Business Portal, Inorma (Zavarovalniška skupina Sava) and Energetika Moj utrip.
 - [Research & Open Source (Markdown)](https://sunesis.si/ai/research-open-source.md): Open-source projects in Linux Foundation ecosystems (INATrace, CUPID) and European research and innovation projects.
 - [Awards & Recognition (Markdown)](https://sunesis.si/ai/awards.md): AI of the Year 2026 (RikoAI), GoDigital 2026 finalist (SI-GEOS AI agent), European Commission Seal of Excellence, Java Duke's Choice Award (KumuluzEE), EuroCloud Award and Slovenian Start:up of the Year finalist.
