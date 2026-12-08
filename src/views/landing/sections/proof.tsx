@@ -18,6 +18,28 @@ export function ProofSection({ content }: ProofSectionProps) {
             <p className="mt-5 text-base leading-8 text-neutral-600">
               {content.text}
             </p>
+            <figure className="mt-6">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcSet="/images/insights/si-geos-glavna-nagrada-godigital-2026/GoDigital2026.avif"
+                />
+                <img
+                  alt={content.awardPhoto.alt}
+                  className="h-auto w-full rounded-lg"
+                  height={678}
+                  loading="lazy"
+                  src="/images/insights/si-geos-glavna-nagrada-godigital-2026/GoDigital2026.jpg"
+                  width={1200}
+                />
+              </picture>
+              <figcaption className="mt-2 text-sm text-neutral-600">
+                <a className="underline" href={content.awardPhoto.href}>
+                  {content.awardPhoto.caption}
+                </a>
+                <span className="block">{content.awardPhoto.credit}</span>
+              </figcaption>
+            </figure>
           </Reveal>
           <RevealGroup className="grid gap-5 sm:grid-cols-2">
             {content.cards.map((card) => (

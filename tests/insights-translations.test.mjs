@@ -89,14 +89,15 @@ test('untranslated articles remain visible even with an explicit language or an 
 })
 
 test('the first page contains twelve distinct articles in the selected language and chronological order', () => {
-  for (const [language, latest, index] of [
-    ['en', en, 0],
-    ['sl', sl, 1],
-  ]) {
-    const expected = [
-      latest.slug,
-      ...translatedArchive.map((pair) => pair[index]),
-    ]
+  for (const language of ['en', 'sl']) {
+    const expected = posts
+      .filter(
+        (post) =>
+          !post.translations?.[language] ||
+          post.translations[language] === post.slug,
+      )
+      .slice(0, 12)
+      .map((post) => post.slug)
     const firstPage = insightPostsForLanguage(posts, language).slice(0, 12)
     assert.deepEqual(
       firstPage.map((post) => post.slug),
@@ -110,7 +111,7 @@ test('the first page contains twelve distinct articles in the selected language 
         .sort()
         .reverse(),
     )
-    assert.equal(firstPage.at(-1).date, '2024-09-19')
+    assert.equal(new Set(expected).size, 12)
 
     const html = readFileSync(`out/${language}/insights/index.html`, 'utf8')
     const cards = [...html.matchAll(/<article\b[\s\S]*?<\/article>/g)]

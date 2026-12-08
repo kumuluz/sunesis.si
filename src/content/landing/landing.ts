@@ -243,6 +243,12 @@ const enLanding = {
       ],
     },
     proof: {
+      awardPhoto: {
+        href: '/en/insights/si-geos-wins-godigital-2026/',
+        alt: 'The GoDigital stage in Brdo pri Kranju as SI-GEOS is announced as the winner',
+        caption: 'Sunesis wins the GoDigital 2026 grand prize for SI-GEOS',
+        credit: 'Photo: Tadej Kreft',
+      },
       title: 'Open source, research and references that prove delivery',
       text: 'Sunesis combines enterprise delivery with open-source contribution and international research work across AI, cloud-edge architectures, IoT, cybersecurity, data platforms and digital infrastructure.',
       cards: [
@@ -569,6 +575,12 @@ const slLanding = {
       ],
     },
     proof: {
+      awardPhoto: {
+        href: '/sl/insights/si-geos-glavna-nagrada-godigital-2026/',
+        alt: 'Oder konference GoDigital na Brdu pri Kranju ob razglasitvi zmage projekta SI-GEOS',
+        caption: 'Sunesis za SI-GEOS prejel glavno nagrado GoDigital 2026',
+        credit: 'Foto: Tadej Kreft',
+      },
       title: 'Odprta koda, raziskave in reference kot dokaz izvedbe',
       text: 'Sunesis združuje enterprise izvedbo, odprtokodni prispevek in mednarodno raziskovalno delo na področjih AI, cloud-edge arhitektur, IoT, kibernetske varnosti, podatkovnih platform in digitalne infrastrukture.',
       cards: [
