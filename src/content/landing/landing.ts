@@ -29,7 +29,7 @@ const enLanding = {
         },
         {
           icon: 'medal',
-          title: 'GoDigital 2026 finalist',
+          title: 'GoDigital 2026',
           product: 'SI-GEOS AI agent',
         },
       ],
@@ -355,7 +355,7 @@ const slLanding = {
         },
         {
           icon: 'medal',
-          title: 'Finalist GoDigital 2026',
+          title: 'GoDigital 2026',
           product: 'AI agent SI-GEOS',
         },
       ],

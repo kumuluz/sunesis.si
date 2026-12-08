@@ -105,7 +105,7 @@ For detailed reference descriptions, see [https://sunesis.si/ai/selected-work.md
 
 RIKO received **AI of the Year 2026 (UI leta 2026)** at the CIO leta event for **RikoAI**, an AgenticAI solution developed by Sunesis on KumuluzAI for analysing complex business documentation and international tenders.
 
-**SI-GEOS**, developed by Sunesis in partnership with SURS and UM FERI, is one of three **GoDigital 2026 finalists**, not an announced winner. The multimodal AI agent connects official statistical and geospatial data with natural-language analysis, maps and charts.
+**SI-GEOS**, developed by Sunesis in partnership with SURS and UM FERI, won the **GoDigital 2026** grand prize for the best digital project of the year. The multimodal AI agent connects official statistical and geospatial data with natural-language analysis, maps and charts.
 
 These complement the Java Duke's Choice Award for KumuluzEE, the European Commission Seal of Excellence, EuroCloud Award and Slovenian Start:up of the Year finalist recognition. See [awards and sources](https://sunesis.si/ai/awards.md).
 

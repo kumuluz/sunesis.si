@@ -6,7 +6,7 @@ const en: CompanyPageContent = {
   seo: {
     title: 'Awards and Recognitions | Sunesis',
     description:
-      'Awards and recognition for Sunesis, Kumuluz and solutions built by Sunesis: AI of the Year 2026 for RikoAI, GoDigital 2026 finalist for SI-GEOS, European Commission Seal of Excellence, Java Duke’s Choice Award, EuroCloud Award and Start:up of the Year finalist.',
+      'Awards and recognition for Sunesis, Kumuluz and solutions built by Sunesis: AI of the Year 2026 for RikoAI, GoDigital 2026 for SI-GEOS, European Commission Seal of Excellence, Java Duke’s Choice Award, EuroCloud Award and Start:up of the Year finalist.',
   },
   hero: {
     type: 'hero',
@@ -36,8 +36,8 @@ const en: CompanyPageContent = {
         },
         {
           icon: Award,
-          title: 'GoDigital 2026 Finalist',
-          text: 'Recognition for the SI-GEOS AI agent. SI-GEOS, developed by Sunesis in partnership with the Statistical Office of the Republic of Slovenia (SURS) and the Faculty of Electrical Engineering and Computer Science of the University of Maribor (FERI), is one of three finalists for the GoDigital 2026 award for the best digital project of the year, presented by the Association for Informatics and Telecommunications (ZIT) at the Chamber of Commerce and Industry of Slovenia and SRIP GoDigital. ([gzs.si](https://www.gzs.si/zdruzenje_za_informatiko_in_telekomunikacije/Novice/ArticleId/92066/znani-finalisti-za-nagrado-godigital-2026x))',
+          title: 'GoDigital 2026',
+          text: 'At the GoDigital conference in Brdo pri Kranju, the Chamber of Commerce and Industry of Slovenia awarded Sunesis the grand prize for the best digital project of 2026. Sunesis develops SI-GEOS with the Statistical Office of the Republic of Slovenia (SURS) and the University of Maribor’s Faculty of Electrical Engineering and Computer Science. [Read about the award](https://sunesis.si/en/insights/si-geos-wins-godigital-2026/).',
           bulletsTitle: 'Why it matters',
           bullets: [
             'Recognizes SI-GEOS, a multimodal AI agent that answers natural-language questions with official statistical and geospatial data, dynamic multi-layer maps, charts and explanations.',
@@ -171,7 +171,7 @@ const sl: CompanyPageContent = {
   seo: {
     title: 'Nagrade in priznanja | Sunesis',
     description:
-      'Nagrade in priznanja za Sunesis, Kumuluz in rešitve, ki jih je razvil Sunesis: UI leta 2026 za RikoAI, finalist GoDigital 2026 za SI-GEOS, pečat odličnosti Evropske komisije, Java Duke’s Choice Award, EuroCloud Award in finalist izbora Slovenski start:up leta.',
+      'Nagrade in priznanja za Sunesis, Kumuluz in rešitve, ki jih je razvil Sunesis: UI leta 2026 za RikoAI, GoDigital 2026 za SI-GEOS, pečat odličnosti Evropske komisije, Java Duke’s Choice Award, EuroCloud Award in finalist izbora Slovenski start:up leta.',
   },
   hero: {
     type: 'hero',
@@ -202,8 +202,8 @@ const sl: CompanyPageContent = {
         },
         {
           icon: Award,
-          title: 'Finalist GoDigital 2026',
-          text: 'Priznanje za AI agenta SI-GEOS. SI-GEOS, ki ga Sunesis razvija v partnerstvu s Statističnim uradom Republike Slovenije (SURS) in Fakulteto za elektrotehniko, računalništvo in informatiko Univerze v Mariboru (FERI), je eden od treh finalistov za nagrado GoDigital 2026 za najboljši digitalni projekt leta, ki jo podeljujeta Združenje za informatiko in telekomunikacije (ZIT) pri Gospodarski zbornici Slovenije in SRIP GoDigital. ([gzs.si](https://www.gzs.si/zdruzenje_za_informatiko_in_telekomunikacije/Novice/ArticleId/92066/znani-finalisti-za-nagrado-godigital-2026x))',
+          title: 'GoDigital 2026',
+          text: 'Gospodarska zbornica Slovenije je na konferenci GoDigital na Brdu pri Kranju Sunesisu podelila glavno nagrado za najboljši digitalni projekt leta 2026. Nagrajeni SI-GEOS razvijamo skupaj s Statističnim uradom Republike Slovenije (SURS) in Fakulteto za elektrotehniko, računalništvo in informatiko Univerze v Mariboru. [Več o nagradi](https://sunesis.si/sl/insights/si-geos-glavna-nagrada-godigital-2026/).',
           bulletsTitle: 'Zakaj je to pomembno',
           bullets: [
             'Priznanje za SI-GEOS, večmodalnega agenta umetne inteligence, ki na vprašanja v naravnem jeziku odgovarja z uradnimi statističnimi in geoprostorskimi podatki, dinamičnimi večslojnimi kartami, grafikoni in razlago.',
