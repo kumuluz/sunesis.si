@@ -10,9 +10,18 @@ export const INSIGHT_SLUGS = insightPosts.map((post) => post.slug)
 
 const postsBySlug = new Map(insightPosts.map((post) => [post.slug, post]))
 
-export type InsightThumbnail = StaticImageData & { contain?: boolean }
+export type InsightThumbnail = StaticImageData & {
+  contain?: boolean
+  avif?: string
+}
 
 const customThumbnails: Record<string, InsightThumbnail> = {
+  'si-geos-glavna-nagrada-godigital-2026': {
+    src: '/images/insights/si-geos-glavna-nagrada-godigital-2026/GoDigital2026.jpg',
+    avif: '/images/insights/si-geos-glavna-nagrada-godigital-2026/GoDigital2026.avif',
+    width: 1200,
+    height: 678,
+  },
   'autonomous-agenticai-organisation': {
     src: '/images/insights/autonomous-agenticai-organisation/digital-worker.svg',
     width: 480,
