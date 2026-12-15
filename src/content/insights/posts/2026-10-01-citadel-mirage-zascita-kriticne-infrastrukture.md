@@ -2,7 +2,7 @@
 layout: post
 title: 'Sunesis s projektom MIRAGE razvija novo generacijo kibernetske zaščite kritične digitalne infrastrukture'
 date: 2026-10-01
-author: matjazbj
+author: ezupancic
 language: sl
 translationKey: citadel-mirage
 categories: [Research & Innovation, Cloud-native & DevOps]

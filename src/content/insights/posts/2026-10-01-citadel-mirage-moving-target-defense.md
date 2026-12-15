@@ -2,7 +2,7 @@
 layout: post
 title: 'Sunesis develops the next generation of cyber protection for critical digital infrastructure with MIRAGE'
 date: 2026-10-01
-author: matjazbj
+author: ezupancic
 language: en
 translationKey: citadel-mirage
 categories: [Research & Innovation, Cloud-native & DevOps]
