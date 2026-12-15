@@ -59,6 +59,12 @@ const customThumbnails: Record<string, InsightThumbnail> = {
     height: 631,
     contain: true,
   },
+  'citadel-mirage-moving-target-defense': {
+    src: '/images/insights/citadel-mirage-moving-target-defense/mirage.webp',
+    width: 1408,
+    height: 768,
+    contain: true,
+  },
   'rikoai-agentic-system-for-complex-technology-projects': {
     src: '/images/insights/rikoai-agentni-sistem-za-kompleksne-tehnoloske-projekte/rikoai-ui-leta-2026.jpg',
     width: 4032,
